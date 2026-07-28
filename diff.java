@@ -13,6 +13,7 @@ class Solution{
             n/=10;
         }
         int result=product-sum;
+        System.out.println("your number");
         System.out.println(result);
     }
 }
