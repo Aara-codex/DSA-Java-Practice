@@ -5,7 +5,7 @@ class Count{
     int n= sc.nextInt();
     System.out.println("Enter a number to found:");
     int x =sc.nextInt();
-    count=0;
+   int count=0;
     while(n>0){
       int r = n%10;
       if (r==x){
